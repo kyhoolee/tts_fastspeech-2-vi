@@ -4,3 +4,5 @@ mkdir ./raw_data/infore
 unzip ./raw_data/infore.zip -d ./raw_data/infore
 rename 's/\.txt$/.lab/' ./raw_data/infore/*.txt
 rm ./raw_data/infore.zip
+
+## 1. Tải dữ liệu training: [audio, transcript]

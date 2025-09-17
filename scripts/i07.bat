@@ -10,3 +10,5 @@ python synthesize.py --restore_step 200000 --mode batch -p config/vpb/preprocess
 
  python synthesize.py --text "Chào bạn" \
  --restore_step 200000 --mode single -p config/vpb/preprocess.yaml -m config/vpb/model.yaml -t config/vpb/train.yaml 
+
+## 4. Dùng model TTS đã train để synthesize text -> audio
